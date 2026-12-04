@@ -1,0 +1,11 @@
+/* TEAM */
+Project: SabirKhan
+Developer: Aethercom
+Design: Aethercom
+Content: Sabir Khan Air and Cargo
+
+/* SITE */
+Language: Persian (Dari)
+Standards: HTML5, CSS3, JavaScript
+Hosting: GitHub Pages
+Last Update: 2026-12-04
